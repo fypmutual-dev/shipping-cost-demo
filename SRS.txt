@@ -1,0 +1,1 @@
+REQ-002 [shipping_total]: The system shall accept integer-annotated inputs `subtotal` and `delivery_fee`. When `subtotal >= 500`, it shall return `subtotal`. When `subtotal < 500`, it shall return `subtotal + delivery_fee`.
